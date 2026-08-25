@@ -1,0 +1,5 @@
+node_modules/
+client/node_modules/
+client/dist/
+data/messages.json
+data/messages.json.tmp
